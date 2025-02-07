@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: ml-turtlebot4-supervised
+Version: 0.0.0
+Summary: A ROS2 package for applying supervised learning techniques to enhance TurtleBot4 performance. This package includes implementations of regression and classification models using sensor data (LiDAR, Odometry and RGB camera) for tasks such as obstacle detection, distance and velocity prediction, and object recognition in a simulated office environment.
+Home-page: UNKNOWN
+Maintainer: MarkBilginer
+Maintainer-email: markbilginer@gmail.com
+License: TODO: License declaration
+Platform: UNKNOWN
+
+UNKNOWN
+
