@@ -1,0 +1,10 @@
+[console_scripts]
+data_collector_node = ml_turtlebot4_supervised.data_collector_node:main
+data_exploration_node = ml_turtlebot4_supervised.data_exploration_node:main
+lidar_range_checker = ml_turtlebot4_supervised.scripts.lidar_range_checker:main
+lidar_visualization_node = ml_turtlebot4_supervised.lidar_visualization_node:main
+odom_visualization_node = ml_turtlebot4_supervised.odom_visualization_node:main
+recovery_node = ml_turtlebot4_supervised.recovery_node:main
+sensor_data_printer = ml_turtlebot4_supervised.scripts.sensor_data_printer:main
+sensor_fusion_odom_visualization_node = ml_turtlebot4_supervised.sensor_fusion_odom_visualization_node:main
+
