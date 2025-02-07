@@ -1,0 +1,3 @@
+source;share/sort/hook/pythonpath.ps1
+source;share/sort/hook/pythonpath.dsv
+source;share/sort/hook/pythonpath.sh
